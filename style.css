@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #12160f;
+}
+
+#time {
+    margin: 0;
+    font-family: "Courier New", monospace;
+    font-size: 6rem;
+    font-weight: bold;
+    color: #e9e5d2;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.05em;
+}
+
+main{
+    text-align: center;
+}
+
+#date {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    color: #b9b7a6;
+}
