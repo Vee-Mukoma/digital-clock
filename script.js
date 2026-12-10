@@ -22,7 +22,7 @@ function updateClock(){
     const minutes = String(now.getMinutes()).padStart(2, "0");
     const seconds = String(now.getSeconds()).padStart(2, "0");
 
-    time.textContent = hours + ":" + minutes + ":" + seconds;
+    time.textContent = hours + ":" + minutes + ":" + seconds + (use24Hour ? "" : " " + suffix);
 
     date.textContent = now.toDateString();
 }
