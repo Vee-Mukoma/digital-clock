@@ -9,6 +9,8 @@ function updateClock(){
     const seconds = String(now.getSeconds()).padStart(2, "0");
 
     time.textContent = hours + ":" + minutes + ":" + seconds;
+
+    date.textContent = now.toDateString();
 }
 
 
